@@ -54,7 +54,7 @@
   panel.appendChild(close);
   sheet.appendChild(mask);
   sheet.appendChild(panel);
-  document.body.appendChild(sheet);
+  // Static edition: the permanent Veridrop link is visible in the page.
 
   function dismiss() {
     if (sheet.parentNode) sheet.parentNode.removeChild(sheet);
